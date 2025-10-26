@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    main{
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color: rgb(149, 167, 167); */
+        background: url(taxi-1574278_1280.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    form{
+        background-color: white;
+        width: 50vw;
+        padding: 1rem;
+        box-shadow: 0 0 1vw rgb(0, 0, 0, 0.521);
+        border-radius: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: .6rem;
+        min-width: 300px;
+    }
+    form .form-header{
+        flex-basis: 100%;
+        text-align: center; 
+        display: flex;
+    }
+    form .input-group{
+        background-color: rgb(0, 137, 131);
+        flex-basis: calc(50% - .6rem);
+        padding: .5rem 1rem;
+        border-radius: .5rem;
+        display: flex;
+        flex-grow: 1;
+        min-width: 150px;
+        align-items: center;
+        gap: .7rem;
+        
+    }
+    form .input-group input{
+        flex-grow: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+        font-size: 1rem;
+        min-width: 0;
+        width: 0;   
+    }
+    form .input-group input::placeholder{
+        color: white;
+        text-transform: capitalize;
+    }
+    form button{
+        flex-basis: 30%;
+        background: transparent;
+        border: 2px solid black;
+        padding: .5rem 1rem;
+        border-radius: .5rem ;
+        cursor: pointer;
+    }
+    form button:hover{
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+    <main>
+        <form action="">
+            <div class="form-header">
+                <h1>contact form</h1>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="frist name">
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="last name">
+            </div>
+            <div style="flex-basis: 100%,"class="input-group">
+                <i class="fa-solid fa-house"></i>
+                <input type="text" placeholder="address">
+            </div>
+            <div style="flex-basis: 100%," class="input-group">
+                <i class="fa-solid fa-at"></i>
+                <input type="text" placeholder="email">
+            </div>
+            <div style="flex-basis: 25%," class="input-group">
+                <i class="fa-solid fa-phone"></i>
+                <input type="text" placeholder="phon number">
+            </div>
+            <div style="flex-basis: 25%," class="input-group">
+                <i class="fa-solid fa-file zip"></i>
+                <input type="text" placeholder="zip code">
+            </div>
+            <div style="flex-basis: 25%,"class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="text"placeholder="password">
+            </div>
+            <div  style="flex-basis: 100%,"class="input-group">
+               <i class="fa-solid fa-check"></i>
+               <input type="text"placeholder="confrim password">
+            </div>
+            <button>
+               submit 
+               <i class="fa-solid fa-square-right"></i>
+            </button>
+        </form>
+    </main>
+</body>
+</html>

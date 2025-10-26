@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang
+="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex; 
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        flex-direction: column;
+        gap: 7rem;
+    }
+    .h1{
+        font-size: 50px;
+        background: linear-gradient(45deg,rgba(255, 255, 255)red);
+        font-family: sans-serif;
+        background-clip: text ;
+        animation: text 3s infinite;
+    }
+    .box{ 
+        width: 300px; 
+        aspect-ratio: 1/1;
+        height: 200px;
+        background-color: rgba(82, 82, 92);
+        animation-name:rounded-box;
+        animation-delay: 1s ;
+        animation: rounded-box 3s ease-out 1s 3 alternate-reverse;
+    } 
+    @keyframes rounded-box{
+        fram{ 
+            border-radius: 10px;
+            width: 100px;
+            background: linear-gradient(to bottom,gray,rgba(255, 255,255,));
+        }
+        to{
+            background: linear-gradient(to top,gray,rgba(255, 255, 255,));
+            width: 200px;
+            border-radius: 50%;
+        }
+    }
+    .box-2{
+        width: 100px;
+        aspect-ratio: 1/1;
+        background-color:aqua ;
+        position: absolute;
+        top: 0;
+        left: 0;
+        animation-name:box-2 ;
+        animation-duration: 10s;
+    }
+    @keyframes box-2{
+        0%{
+            top: 0;
+            left: 0;
+        }
+        25%{
+            top: 0;
+            background-color: orange;
+            border-radius: 50%;
+            left: calc(100vw - 100px);
+        }
+        50%{
+            top: calc(100vh - 100px);
+            left: calc(100vw - 100px);
+        }
+        75%{
+            top: calc(100vh - 100px);
+            left: 0;
+        }
+        100%{
+            top: 0;
+            left: 0;
+        }
+    }
+</style>
+<body>
+        <h1>this is a animation</h1> 
+        <div class="box"></div>
+        <div class="box-2"></div>
+   
+</body>
+</html>

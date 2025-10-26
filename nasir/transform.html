@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing:border-box ;
+    }
+     body{
+        height: 100vh; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+    }
+    .progress{
+        height: 50px;
+        background-color: white;
+        /* padding: 0 16rem; */
+        margin-top: 20px;
+    }
+    .progress-bar{
+        background-color: #cac9c9;
+        height: 4px;
+        margin-top: 1rem ;
+        position: relative;
+        
+    }
+    .progress-bar i{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-radius: inherit;
+        background-color: blue;
+        width: 70%;
+        height: 100%;
+    }
+    .progress-bar i{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-radius: inherit;
+        background-color: blue;
+        width: 70%;
+        height: 100%;
+    }
+    .home{
+
+        /* display: flex; */
+        border: 1px solid grey;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        width: 700px;
+        align-items: center;
+        /* padding: 0 16rem; */
+    
+    }
+    .text-container{
+        float: right;
+        width: 60%;
+    }
+    .text-container h1{
+        color: blue;
+    }
+    .progress-header{
+        display: flex;
+        justify-content: space-between;
+    }
+    .image{
+        width: 250px;
+        margin: auto;
+        height: 250px;
+        float: left;
+    }
+    img{
+        border-radius: 20px;
+        padding: 10px 15px 10px 10px;
+        width: 100%;
+        height: auto;
+    }
+</style>
+<body>
+    <section class="home">
+        <div class="image"><img src="staff-7890790_1280.jpg" alt=""></div>
+       <div class="text-container">
+         <h1>Secure Features</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.  Itaque, minus autem? Iusto id nam dignissimos iste,.....></p>
+         
+      <div class="progress">
+         <div class="progress-header">
+            <h4>smart home securty</h4>
+            <span>70%</span>
+           </div>
+          <div class="progress-bar">
+            <i></i>
+         </div>
+        </div>
+        <div class="progress">
+           <div class="progress-header">
+               <h4>cyber securty</h4>
+               <span>50%</span>
+           </div>
+           <div class="progress-bar">
+            <i></i>
+         </div>
+       </div>
+       <div class="progress">
+         <div class="progress-header">
+            <h4>cctv camra</h4>
+            <span>35%</span>
+         </div>
+          <div class="progress-bar">
+            <i></i>
+          </div>
+        </div>
+    </div>
+    </section>
+</body>
+</html>
